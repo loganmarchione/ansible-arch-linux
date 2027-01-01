@@ -34,7 +34,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip3 install -r requirements.txt --break-system-packages
-          ansible-galaxy install -r requirements.yml
+          ansible-galaxy install -r requirements.yml --no-deps
 
       - name: Display versions
         run: |

@@ -1,4 +1,5 @@
 ---
+offline: true  # otherwise ansible-lint installs requirements.yml itself, without --no-deps
 enable_list:
   - fqcn-builtins  # opt-in
 exclude_paths:

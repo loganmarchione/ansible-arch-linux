@@ -28,7 +28,7 @@ Ansible playbook to setup my Arch Linux machines (i.e., meant to be run against 
    ```
 1. Install the Ansible requirements
    ```
-   ansible-galaxy install -r requirements.yml
+   ansible-galaxy install -r requirements.yml --no-deps
    ```
 1. (Optional) Edit the variables in `group_vars`
 1. (Optional) Run the playbook in check mode to view potential changes

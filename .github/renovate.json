@@ -13,10 +13,27 @@
   "labels": [
     "renovatebot"
   ],
+  "minimumReleaseAge": "7 days",
+  "ansible-galaxy": {
+    "enabled": false
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Update Ansible collections pinned to GitHub commit SHAs",
+      "managerFilePatterns": [
+        "/^requirements\\.yml$/"
+      ],
+      "matchStrings": [
+        "name: https://github\\.com/(?<depName>[^\\s/]+/[^\\s/]+)\\.git\\s+type: git\\s+version: (?<currentDigest>[a-f0-9]{40})\\s+# (?<currentValue>\\S+)"
+      ],
+      "datasourceTemplate": "github-tags",
+      "versioningTemplate": "semver"
+    }
+  ],
   "packageRules": [
     {
       "matchManagers": [
-        "ansible-galaxy",
         "pip_requirements"
       ],
       "matchUpdateTypes": [
