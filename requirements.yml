@@ -12,4 +12,4 @@ collections:
     version: 5f70dd8678885157cb186e8b64382a30cab3e12f  # 1.1.5
   - name: https://github.com/kewlfft/ansible-aur.git
     type: git
-    version: 7affd00193b03bf820ebcd8b13dfa81aab59803e  # v0.13.0
+    version: 2dec76ae77ad7b65be3f7b93cf9cefa370c1b681  # v0.13.1
