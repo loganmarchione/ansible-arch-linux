@@ -5,7 +5,7 @@
 collections:
   - name: https://github.com/ansible-collections/community.general.git
     type: git
-    version: 049524674b13ad9782849c427266935c8ec61954  # 13.4.0
+    version: f48609fcd539cb4dbecddbaaec4f3e1bcca86225  # 13.5.2
   # Dependency of community.general
   - name: https://github.com/ansible-collections/community.library_inventory_filtering.git
     type: git
